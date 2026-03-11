@@ -25,13 +25,13 @@ namespace ApiForDatabase.Controllers
 
 
         [HttpGet("GetSqlVersion")]
-        public async Task<string> GetSqlVersion()
+        public async Task<string?> GetSqlVersion()
         {
             string queryString = "SELECT @@VERSION";
 
             SqlCommand command = new SqlCommand(queryString, ConnectionInfo.connection);
 
-            var answer = (string) await command.ExecuteScalarAsync();
+            var answer = (string?) await command.ExecuteScalarAsync();
             return answer;
         }
     }
