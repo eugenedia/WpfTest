@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ApiForDatabase/ApiForDatabase.csproj" />
+  <Project Path="TestApi/TestApi.csproj" Id="03f307f0-5f09-4294-8151-f1bdaf967f96" />
+</Solution>
